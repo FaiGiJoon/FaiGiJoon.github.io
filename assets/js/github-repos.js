@@ -1,7 +1,7 @@
 'use strict';
 
 const GITHUB_USERNAME = 'FaiGiJoon';
-const MAX_REPOS = 6;
+const INITIAL_REPOS = 6;
 
 async function fetchGitHubRepos() {
     const container = document.getElementById('github-repos-container');
@@ -14,8 +14,7 @@ async function fetchGitHubRepos() {
         const repos = (await response.json())
             // Skip forks, archived repos and this website's own repo
             .filter(repo => !repo.fork && !repo.archived && repo.name.toLowerCase() !== `${GITHUB_USERNAME.toLowerCase()}.github.io`)
-            .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
-            .slice(0, MAX_REPOS);
+            .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
 
         container.setAttribute('aria-busy', 'false');
 
@@ -67,8 +66,12 @@ function renderMessage(container, title, body) {
 function renderRepos(repos, container) {
     container.innerHTML = '';
 
-    repos.forEach(repo => {
+    repos.forEach((repo, index) => {
         const card = document.createElement('a');
+        if (index >= INITIAL_REPOS) {
+            card.style.display = 'none';
+            card.dataset.extraRepo = '';
+        }
         card.href = safeUrl(repo.html_url);
         card.target = '_blank';
         card.rel = 'noopener noreferrer';
@@ -102,6 +105,8 @@ function renderRepos(repos, container) {
         container.appendChild(card);
     });
 
+    renderShowAllToggle(repos.length, container);
+
     if (globalThis.lucide) {
         globalThis.lucide.createIcons();
     }
@@ -110,6 +115,38 @@ function renderRepos(repos, container) {
     } else {
         container.querySelectorAll('.reveal').forEach(el => el.classList.add('active'));
     }
+}
+
+function renderShowAllToggle(total, container) {
+    const existing = document.getElementById('github-repos-toggle');
+    if (existing) existing.remove();
+    if (total <= INITIAL_REPOS) return;
+
+    const wrapper = document.createElement('div');
+    wrapper.id = 'github-repos-toggle';
+    wrapper.className = 'flex justify-center mt-8';
+
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'btn btn-secondary';
+    button.setAttribute('aria-controls', container.id);
+    button.setAttribute('aria-expanded', 'false');
+
+    const setLabel = expanded => {
+        button.textContent = expanded ? 'Show fewer projects' : `Show all ${total} projects`;
+        button.setAttribute('aria-expanded', String(expanded));
+    };
+    setLabel(false);
+
+    button.addEventListener('click', () => {
+        const expanded = button.getAttribute('aria-expanded') !== 'true';
+        container.querySelectorAll('[data-extra-repo]').forEach(card => { card.style.display = expanded ? '' : 'none'; });
+        setLabel(expanded);
+        if (!expanded) container.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
+
+    wrapper.appendChild(button);
+    container.insertAdjacentElement('afterend', wrapper);
 }
 
 document.addEventListener('DOMContentLoaded', fetchGitHubRepos);
