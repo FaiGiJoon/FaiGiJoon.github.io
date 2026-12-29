@@ -17,6 +17,8 @@ Shared assets used by every page (index, blog, post layout):
 - `assets/js/main.js` — icons, accessible mobile menu, active nav link, scroll reveal
 - `_includes/nav.html` / `_includes/footer.html` — navigation and footer for Jekyll pages
 
+`shuto/` holds SHUTO / EDENFALL, a 3D street racing game (Three.js, plain scripts, no build step), linked from its blog post.
+
 ### Technologies
 
 - Tailwind CSS (via CDN) with a small custom configuration for colors, animations and fonts.

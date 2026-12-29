@@ -584,6 +584,8 @@ button:focus-visible {
 .prose h3 { font-size: 1.25rem; font-weight: 600; margin-top: 2rem; margin-bottom: 0.75rem; color: var(--ink); }
 .prose p { margin-bottom: 1.25rem; line-height: 1.8; color: var(--body); }
 .prose a { color: var(--brand-strong); text-decoration: underline; text-underline-offset: 3px; }
+.prose a.btn { text-decoration: none; }
+.prose a.btn-primary { color: var(--btn-fg); }
 .prose ul, .prose ol { margin: 0 0 1.25rem 1.25rem; color: var(--body); line-height: 1.8; }
 .prose ul { list-style: disc; }
 .prose ol { list-style: decimal; }
