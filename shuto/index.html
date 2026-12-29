@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>SHUTO / EDENFALL</title>
+<meta name="description" content="A 3D street racing game set in a rainy neon city, playable in the browser.">
+<link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="gl" class="screen"></canvas><canvas id="gpu" class="screen" hidden></canvas><canvas id="hud"></canvas>
+<div id="touch"><div><button data-code="KeyA">◀</button><button data-code="KeyD">▶</button></div><div><button data-code="Space">DRIFT</button><button data-code="KeyS">BRK</button><button data-code="KeyW">GAS</button></div></div>
+<button id="mobileMenu" aria-label="Menu">☰</button>
+<div id="pause" hidden><div id="panel"><div class="eyebrow">SHUTO &nbsp; / &nbsp; EDENFALL</div><h1>PIT LANE</h1><div id="options"></div><p id="help"></p><a id="leave" href="../blog.html">Back to the blog</a></div></div>
+<div id="studio" hidden>
+<div><b>SHUTO　/　STUDIO</b><span id="readout"></span><button data-studio="KeyU">U　 SAVE PNG</button><button data-studio="KeyI">ESC　 EXIT</button></div>
+<i id="reticle"></i><div><span>WASD　 MOVE　　 Q E　 HEIGHT　　 SHIFT　 FAST　　 DRAG　 LOOK　　 SCROLL　 ZOOM<br><em>CLICK　 FOCUS　　 B　 LENS　　 + / −　 EXPOSURE　　 R　 RESET　　 H　 HIDE CONTROLS</em></span></div></div>
+<div id="loading"><section><div class="logohead"><span>//</span>SHUTO</div><div class="sub">EDENFALL</div><div class="progress"><div id="bar"></div></div><div id="stage">STARTING ENGINE</div></section></div>
+<script src="js/00-boot.js"></script>
+<script src="js/01-three.min.js"></script>
+<script src="js/02-data-packs.js"></script>
+<script src="js/03-geometry.js"></script>
+<script src="js/04-reflection.js"></script>
+<script src="js/05-postfx.js"></script>
+<script src="js/06-physics.js"></script>
+<script src="js/07-audio.js"></script>
+<script src="js/08-race.js"></script>
+<script src="js/09-autodrive.js"></script>
+<script src="js/10-retail.js"></script>
+<script src="js/11-streetdetail.js"></script>
+<script src="js/12-gallery.js"></script>
+<script src="js/13-skywell.js"></script>
+<script src="js/14-gardens.js"></script>
+<script src="js/15-population.js"></script>
+<script src="js/16-fleet.js"></script>
+<script src="js/17-traffic.js"></script>
+<script src="js/18-garage.js"></script>
+<script src="js/19-serpent.js"></script>
+<script src="js/20-props.js"></script>
+<script src="js/21-effects.js"></script>
+<script src="js/22-hud.js"></script>
+<script src="js/23-map.js"></script>
+<script src="js/24-photo.js"></script>
+<script src="js/25-sun.js"></script>
+<script src="js/26-train.js"></script>
+<script src="js/28-expansion.js"></script>
+<script src="js/29-exhaust.js"></script>
+<script src="js/30-cinematic.js"></script>
+<script src="js/27-main.js"></script>
+
+</body></html>
