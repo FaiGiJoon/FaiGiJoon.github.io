@@ -16,7 +16,7 @@ The first load is about 10 MB. A computer with a real graphics card gives the be
 
 ### What you can do
 
-* Race three events, or drive around freely.
+* Race four events, or drive around freely.
 * Pick from six cars and nine paint colours.
 * Leave the city on Route 1, through the tunnel and out to the old town of Hanamachi.
 * Change the sky and the weather, from a clear sunrise to a storm at night.
