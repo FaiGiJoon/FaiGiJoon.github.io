@@ -1,35 +1,35 @@
-<svg viewBox="0 0 760 320" role="img" aria-label="Base stats reach 95 percent by step 4,000, while type versus dual type stays near 40 percent until step 6,000 and then climbs to 95 percent by step 10,000">
-<path d="M60 264H490" class="grid"/>
-<text x="50" y="268" class="small" text-anchor="end">0%</text>
-<path d="M60 204H490" class="grid"/>
-<text x="50" y="208" class="small" text-anchor="end">25%</text>
-<path d="M60 144H490" class="grid"/>
-<text x="50" y="148" class="small" text-anchor="end">50%</text>
-<path d="M60 84H490" class="grid"/>
-<text x="50" y="88" class="small" text-anchor="end">75%</text>
-<path d="M60 24H490" class="grid"/>
-<text x="50" y="28" class="small" text-anchor="end">100%</text>
-<text x="60" y="286" class="small" text-anchor="middle">2,000</text>
-<text x="167.5" y="286" class="small" text-anchor="middle">4,000</text>
-<text x="275" y="286" class="small" text-anchor="middle">6,000</text>
-<text x="382.5" y="286" class="small" text-anchor="middle">8,000</text>
-<text x="490" y="286" class="small" text-anchor="middle">10,000</text>
-<text x="275" y="310" class="small" text-anchor="middle">training step</text>
-<path d="M60 96L167.5 36L275 24L382.5 24L490 24" class="line"/>
-<path d="M60 132L167.5 108L275 84L382.5 60L490 48" class="line dash"/>
-<path d="M60 216L167.5 132L275 120L382.5 96L490 72" class="line dots"/>
-<path d="M60 168L167.5 168L275 156L382.5 120L490 36" class="line main"/>
-<circle cx="60" cy="168" r="4" class="dot"/>
-<circle cx="167.5" cy="168" r="4" class="dot"/>
-<circle cx="275" cy="156" r="4" class="dot"/>
-<circle cx="382.5" cy="120" r="4" class="dot"/>
-<circle cx="490" cy="36" r="4" class="dot"/>
-<path d="M496 24L516 16" class="wire"/>
-<text x="522" y="20" class="small">100% Base stats</text>
-<path d="M496 36L516 38" class="wire"/>
-<text x="522" y="42" class="strong">95% Type vs dual type</text>
-<path d="M496 48L516 60" class="wire"/>
-<text x="522" y="64" class="small">90% Type vs Pokémon</text>
-<path d="M496 72L516 82" class="wire"/>
-<text x="522" y="86" class="small">80% Who is faster</text>
+<svg viewBox="0 0 760 320" role="img" fill="currentColor" aria-label="Base stats reach 95 percent by step 4,000, while type versus dual type stays near 40 percent until step 6,000 and then climbs to 95 percent by step 10,000">
+<path d="M60 264H490" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="50" y="268" class="small" font-size="12" text-anchor="end">0%</text>
+<path d="M60 204H490" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="50" y="208" class="small" font-size="12" text-anchor="end">25%</text>
+<path d="M60 144H490" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="50" y="148" class="small" font-size="12" text-anchor="end">50%</text>
+<path d="M60 84H490" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="50" y="88" class="small" font-size="12" text-anchor="end">75%</text>
+<path d="M60 24H490" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="50" y="28" class="small" font-size="12" text-anchor="end">100%</text>
+<text x="60" y="286" class="small" font-size="12" text-anchor="middle">2,000</text>
+<text x="167.5" y="286" class="small" font-size="12" text-anchor="middle">4,000</text>
+<text x="275" y="286" class="small" font-size="12" text-anchor="middle">6,000</text>
+<text x="382.5" y="286" class="small" font-size="12" text-anchor="middle">8,000</text>
+<text x="490" y="286" class="small" font-size="12" text-anchor="middle">10,000</text>
+<text x="275" y="310" class="small" font-size="12" text-anchor="middle">training step</text>
+<path d="M60 96L167.5 36L275 24L382.5 24L490 24" class="line" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M60 132L167.5 108L275 84L382.5 60L490 48" class="line dash" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M60 216L167.5 132L275 120L382.5 96L490 72" class="line dots" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 3"/>
+<path d="M60 168L167.5 168L275 156L382.5 120L490 36" class="line main" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="60" cy="168" r="4" class="dot" fill="currentColor"/>
+<circle cx="167.5" cy="168" r="4" class="dot" fill="currentColor"/>
+<circle cx="275" cy="156" r="4" class="dot" fill="currentColor"/>
+<circle cx="382.5" cy="120" r="4" class="dot" fill="currentColor"/>
+<circle cx="490" cy="36" r="4" class="dot" fill="currentColor"/>
+<path d="M496 24L516 16" class="wire" fill="none" stroke="currentColor"/>
+<text x="522" y="20" class="small" font-size="12">100% Base stats</text>
+<path d="M496 36L516 38" class="wire" fill="none" stroke="currentColor"/>
+<text x="522" y="42" class="strong" font-size="13" font-weight="600">95% Type vs dual type</text>
+<path d="M496 48L516 60" class="wire" fill="none" stroke="currentColor"/>
+<text x="522" y="64" class="small" font-size="12">90% Type vs Pokémon</text>
+<path d="M496 72L516 82" class="wire" fill="none" stroke="currentColor"/>
+<text x="522" y="86" class="small" font-size="12">80% Who is faster</text>
 </svg>

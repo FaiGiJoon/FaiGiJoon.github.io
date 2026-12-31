@@ -1,47 +1,47 @@
-<svg viewBox="0 0 760 364" role="img" aria-label="Model architecture: tokens go through an embedding, four identical transformer blocks and a final norm to predict the next token">
-<defs><marker id="nm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="head"/></marker></defs>
-<rect x="12" y="12" width="220" height="48" rx="6" class="box"/>
-<text x="122" y="32" class="strong" text-anchor="middle">Tokens</text>
-<text x="122" y="49" class="small" text-anchor="middle">own BPE, 4,096 tokens</text>
-<path d="M122 60V84" class="wire" marker-end="url(#nm-arrow)"/>
-<rect x="12" y="84" width="220" height="48" rx="6" class="box"/>
-<text x="122" y="104" class="strong" text-anchor="middle">Embedding</text>
-<text x="122" y="121" class="small" text-anchor="middle">token to 256 numbers</text>
-<path d="M122 132V156" class="wire" marker-end="url(#nm-arrow)"/>
-<rect x="12" y="156" width="220" height="48" rx="6" class="box accent"/>
-<text x="122" y="176" class="strong" text-anchor="middle">4 transformer blocks</text>
-<text x="122" y="193" class="small" text-anchor="middle">803,328 params each</text>
-<path d="M122 204V228" class="wire" marker-end="url(#nm-arrow)"/>
-<rect x="12" y="228" width="220" height="48" rx="6" class="box"/>
-<text x="122" y="248" class="strong" text-anchor="middle">RMSNorm</text>
-<text x="122" y="265" class="small" text-anchor="middle">rescales the vector</text>
-<path d="M122 276V300" class="wire" marker-end="url(#nm-arrow)"/>
-<rect x="12" y="300" width="220" height="48" rx="6" class="box"/>
-<text x="122" y="320" class="strong" text-anchor="middle">Next token</text>
-<text x="122" y="337" class="small" text-anchor="middle">shares embedding table</text>
-<path d="M232 180H284" class="wire dash"/><rect x="284" y="12" width="464" height="340" rx="6" class="box frame"/>
-<text x="300" y="34" class="strong">Inside one block</text>
-<rect x="330" y="64" width="270" height="32" rx="6" class="box"/>
-<text x="465" y="84" class="strong" text-anchor="middle">RMSNorm</text>
-<rect x="330" y="108" width="270" height="48" rx="6" class="box"/>
-<text x="465" y="128" class="strong" text-anchor="middle">Attention with RoPE</text>
-<text x="465" y="145" class="small" text-anchor="middle">4 heads, looks back only</text>
-<rect x="330" y="204" width="270" height="32" rx="6" class="box"/>
-<text x="465" y="224" class="strong" text-anchor="middle">RMSNorm</text>
-<rect x="330" y="248" width="270" height="48" rx="6" class="box"/>
-<text x="465" y="268" class="strong" text-anchor="middle">SwiGLU feed-forward</text>
-<text x="465" y="285" class="small" text-anchor="middle">256 to 704 and back</text>
-<circle cx="465" cy="176" r="10" class="box"/><path d="M460 176H470M465 171V181" class="wire"/>
-<circle cx="465" cy="316" r="10" class="box"/><path d="M460 316H470M465 311V321" class="wire"/>
-<path d="M465 46V64" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 96V108" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 156V166" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 186V204" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 236V248" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 296V306" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 326V344" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 54H650V176H475" class="wire" marker-end="url(#nm-arrow)"/>
-<path d="M465 194H650V316H475" class="wire" marker-end="url(#nm-arrow)"/>
-<text x="660" y="119" class="small">skip</text>
-<text x="660" y="259" class="small">skip</text>
+<svg viewBox="0 0 760 364" role="img" fill="currentColor" aria-label="Model architecture: tokens go through an embedding, four identical transformer blocks and a final norm to predict the next token">
+<defs><marker id="nm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="head" fill="currentColor"/></marker></defs>
+<rect x="12" y="12" width="220" height="48" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="122" y="32" class="strong" font-size="13" font-weight="600" text-anchor="middle">Tokens</text>
+<text x="122" y="49" class="small" font-size="12" text-anchor="middle">own BPE, 4,096 tokens</text>
+<path d="M122 60V84" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<rect x="12" y="84" width="220" height="48" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="122" y="104" class="strong" font-size="13" font-weight="600" text-anchor="middle">Embedding</text>
+<text x="122" y="121" class="small" font-size="12" text-anchor="middle">token to 256 numbers</text>
+<path d="M122 132V156" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<rect x="12" y="156" width="220" height="48" rx="6" class="box accent" fill="none" stroke="currentColor"/>
+<text x="122" y="176" class="strong" font-size="13" font-weight="600" text-anchor="middle">4 transformer blocks</text>
+<text x="122" y="193" class="small" font-size="12" text-anchor="middle">803,328 params each</text>
+<path d="M122 204V228" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<rect x="12" y="228" width="220" height="48" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="122" y="248" class="strong" font-size="13" font-weight="600" text-anchor="middle">RMSNorm</text>
+<text x="122" y="265" class="small" font-size="12" text-anchor="middle">rescales the vector</text>
+<path d="M122 276V300" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<rect x="12" y="300" width="220" height="48" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="122" y="320" class="strong" font-size="13" font-weight="600" text-anchor="middle">Next token</text>
+<text x="122" y="337" class="small" font-size="12" text-anchor="middle">shares embedding table</text>
+<path d="M232 180H284" class="wire dash" fill="none" stroke="currentColor" stroke-dasharray="6 4"/><rect x="284" y="12" width="464" height="340" rx="6" class="box frame" fill="none" stroke="currentColor"/>
+<text x="300" y="34" class="strong" font-size="13" font-weight="600">Inside one block</text>
+<rect x="330" y="64" width="270" height="32" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="465" y="84" class="strong" font-size="13" font-weight="600" text-anchor="middle">RMSNorm</text>
+<rect x="330" y="108" width="270" height="48" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="465" y="128" class="strong" font-size="13" font-weight="600" text-anchor="middle">Attention with RoPE</text>
+<text x="465" y="145" class="small" font-size="12" text-anchor="middle">4 heads, looks back only</text>
+<rect x="330" y="204" width="270" height="32" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="465" y="224" class="strong" font-size="13" font-weight="600" text-anchor="middle">RMSNorm</text>
+<rect x="330" y="248" width="270" height="48" rx="6" class="box" fill="none" stroke="currentColor"/>
+<text x="465" y="268" class="strong" font-size="13" font-weight="600" text-anchor="middle">SwiGLU feed-forward</text>
+<text x="465" y="285" class="small" font-size="12" text-anchor="middle">256 to 704 and back</text>
+<circle cx="465" cy="176" r="10" class="box" fill="none" stroke="currentColor"/><path d="M460 176H470M465 171V181" class="wire" fill="none" stroke="currentColor"/>
+<circle cx="465" cy="316" r="10" class="box" fill="none" stroke="currentColor"/><path d="M460 316H470M465 311V321" class="wire" fill="none" stroke="currentColor"/>
+<path d="M465 46V64" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 96V108" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 156V166" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 186V204" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 236V248" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 296V306" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 326V344" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 54H650V176H475" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<path d="M465 194H650V316H475" class="wire" fill="none" stroke="currentColor" marker-end="url(#nm-arrow)"/>
+<text x="660" y="119" class="small" font-size="12">skip</text>
+<text x="660" y="259" class="small" font-size="12">skip</text>
 </svg>
