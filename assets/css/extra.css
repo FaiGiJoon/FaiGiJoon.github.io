@@ -101,6 +101,17 @@ body::before {
     image-rendering: pixelated;
     image-rendering: crisp-edges;
 }
+/* Holiday sparks from seasons.js, above the page but never in the way of a click */
+.season-burst {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
 
 .font-mono {
     font-family: var(--font-mono);
