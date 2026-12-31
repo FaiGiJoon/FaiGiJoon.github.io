@@ -1,24 +1,24 @@
-<svg viewBox="0 0 760 312" role="img" aria-label="Training loss falls from 3.79 to 0.0023 over 10,800 steps, on a logarithmic scale">
-<path d="M70 16H670" class="grid"/>
-<text x="60" y="20" class="small" text-anchor="end">10</text>
-<path d="M70 76H670" class="grid"/>
-<text x="60" y="80" class="small" text-anchor="end">1</text>
-<path d="M70 136H670" class="grid"/>
-<text x="60" y="140" class="small" text-anchor="end">0.1</text>
-<path d="M70 196H670" class="grid"/>
-<text x="60" y="200" class="small" text-anchor="end">0.01</text>
-<path d="M70 256H670" class="grid"/>
-<text x="60" y="260" class="small" text-anchor="end">0.001</text>
-<text x="70" y="278" class="small" text-anchor="middle">0</text>
-<text x="181.111" y="278" class="small" text-anchor="middle">2,000</text>
-<text x="292.222" y="278" class="small" text-anchor="middle">4,000</text>
-<text x="403.333" y="278" class="small" text-anchor="middle">6,000</text>
-<text x="514.444" y="278" class="small" text-anchor="middle">8,000</text>
-<text x="625.556" y="278" class="small" text-anchor="middle">10,000</text>
-<text x="370" y="302" class="small" text-anchor="middle">training step</text>
-<path d="M81.1 41.3L92.2 65.7L103.3 73.9L114.4 82.7L125.6 92.3L136.7 101.6L147.8 112.4L158.9 121.7L170.0 129.8L181.1 134.3L192.2 139.9L203.3 143.5L214.4 147.4L225.6 149.2L236.7 152.1L247.8 153.5L258.9 155.3L270.0 158.1L281.1 158.0L292.2 163.4L303.3 164.6L314.4 167.0L325.6 166.5L336.7 169.5L347.8 171.4L358.9 172.4L370.0 172.7L381.1 173.6L392.2 176.5L403.3 174.6L414.4 177.3L425.6 179.7L436.7 185.1L447.8 184.6L458.9 191.0L470.0 192.1L481.1 196.5L492.2 198.5L503.3 202.5L514.4 197.3L525.6 204.6L536.7 208.0L547.8 206.0L558.9 211.6L570.0 212.5L581.1 214.6L592.2 225.7L603.3 224.9L614.4 224.9L625.6 227.4L636.7 231.1L647.8 237.9L658.9 243.8L670.0 234.3" class="line main"/>
-<circle cx="81.1" cy="41.3" r="4" class="dot"/>
-<circle cx="670.0" cy="234.3" r="4" class="dot"/>
-<text x="93.1111" y="45.2954" class="strong">3.79</text>
-<text x="680" y="238.296" class="strong">0.0023</text>
+<svg viewBox="0 0 760 312" role="img" fill="currentColor" aria-label="Training loss falls from 3.79 to 0.0023 over 10,800 steps, on a logarithmic scale">
+<path d="M70 16H670" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="60" y="20" class="small" font-size="12" text-anchor="end">10</text>
+<path d="M70 76H670" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="60" y="80" class="small" font-size="12" text-anchor="end">1</text>
+<path d="M70 136H670" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="60" y="140" class="small" font-size="12" text-anchor="end">0.1</text>
+<path d="M70 196H670" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="60" y="200" class="small" font-size="12" text-anchor="end">0.01</text>
+<path d="M70 256H670" class="grid" stroke="currentColor" stroke-opacity="0.2"/>
+<text x="60" y="260" class="small" font-size="12" text-anchor="end">0.001</text>
+<text x="70" y="278" class="small" font-size="12" text-anchor="middle">0</text>
+<text x="181.111" y="278" class="small" font-size="12" text-anchor="middle">2,000</text>
+<text x="292.222" y="278" class="small" font-size="12" text-anchor="middle">4,000</text>
+<text x="403.333" y="278" class="small" font-size="12" text-anchor="middle">6,000</text>
+<text x="514.444" y="278" class="small" font-size="12" text-anchor="middle">8,000</text>
+<text x="625.556" y="278" class="small" font-size="12" text-anchor="middle">10,000</text>
+<text x="370" y="302" class="small" font-size="12" text-anchor="middle">training step</text>
+<path d="M81.1 41.3L92.2 65.7L103.3 73.9L114.4 82.7L125.6 92.3L136.7 101.6L147.8 112.4L158.9 121.7L170.0 129.8L181.1 134.3L192.2 139.9L203.3 143.5L214.4 147.4L225.6 149.2L236.7 152.1L247.8 153.5L258.9 155.3L270.0 158.1L281.1 158.0L292.2 163.4L303.3 164.6L314.4 167.0L325.6 166.5L336.7 169.5L347.8 171.4L358.9 172.4L370.0 172.7L381.1 173.6L392.2 176.5L403.3 174.6L414.4 177.3L425.6 179.7L436.7 185.1L447.8 184.6L458.9 191.0L470.0 192.1L481.1 196.5L492.2 198.5L503.3 202.5L514.4 197.3L525.6 204.6L536.7 208.0L547.8 206.0L558.9 211.6L570.0 212.5L581.1 214.6L592.2 225.7L603.3 224.9L614.4 224.9L625.6 227.4L636.7 231.1L647.8 237.9L658.9 243.8L670.0 234.3" class="line main" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="81.1" cy="41.3" r="4" class="dot" fill="currentColor"/>
+<circle cx="670.0" cy="234.3" r="4" class="dot" fill="currentColor"/>
+<text x="93.1111" y="45.2954" class="strong" font-size="13" font-weight="600">3.79</text>
+<text x="680" y="238.296" class="strong" font-size="13" font-weight="600">0.0023</text>
 </svg>
