@@ -556,8 +556,13 @@
             drawBackdrop();
         }
         ctx.drawImage(backdrop, 0, 0);
+        // seasons.js adds the holidays; without it the scene is simply the everyday one
+        const seasons = window.Seasons;
+        const scene = { ctx, W, H, horizon, tick, dark, rect, sprite, tone, rnd };
         drawSky();
+        if (seasons) seasons.sky(scene);
         drawSea();
+        if (seasons) seasons.sea(scene);
         drawIsland();
         drawPlane();
         drawDolphins();
@@ -565,11 +570,16 @@
         // On wide screens the flamingos move left to make room for the sand bar.
         const wide = W >= 190;
         if (wide) drawSandBar();
-        drawFlamingo(W - (wide ? 66 : 20), 0, false);
-        drawFlamingo(W - (wide ? 88 : 38), 17, true);
+        const headY = H - 3 - FLAMINGO_BODY.length - FLAMINGO_HEAD.length + 1;
+        const flamingos = [
+            { x: W - (wide ? 66 : 20), phase: 0, flip: false, headY },
+            { x: W - (wide ? 88 : 38), phase: 17, flip: true, headY },
+        ];
+        flamingos.forEach((f) => drawFlamingo(f.x, f.phase, f.flip));
         drawPelican();
         drawPrikichis();
         drawParrot();
+        if (seasons) seasons.front(scene, flamingos);
     }
 
     function resize() {

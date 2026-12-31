@@ -121,6 +121,8 @@
     }
 
     // ---------- clicking: fly over and talk ----------
+    const holiday = window.Seasons ? window.Seasons.greeting() : '';
+    if (holiday) EMPTY_CLICK.unshift(holiday);
     let emptyClicks = 0;
     document.addEventListener('click', (e) => {
         if (e.button !== 0) return;
