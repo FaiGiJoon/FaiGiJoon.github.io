@@ -593,6 +593,29 @@ button:focus-visible {
 .prose pre { background: var(--chassis); border: 1px solid var(--glass-border); border-radius: 0.5rem; padding: 1rem; overflow-x: auto; margin-bottom: 1.25rem; }
 .prose pre code { background: none; padding: 0; color: #dbe3ee; }
 .prose img { border-radius: 0.5rem; margin: 1.5rem 0; }
+.prose table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.875rem; line-height: 1.6; color: var(--body); background: var(--surface); border: 1px solid var(--line); border-radius: 0.5rem; }
+.prose th, .prose td { padding: 0.5rem 1rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.prose th { font-weight: 600; color: var(--ink); }
+.prose tbody tr:last-child td { border-bottom: 0; }
+
+/* Inline SVG charts in posts: theme colours, so they follow light and dark */
+.chart { margin: 1.5rem 0; padding: 1rem; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 0.5rem; }
+.chart svg { display: block; width: 100%; min-width: 34rem; height: auto; }
+.chart figcaption { margin-top: 0.75rem; font-size: 0.8125rem; line-height: 1.6; color: var(--muted); }
+.chart text { font-family: var(--font-mono); font-size: 13px; fill: var(--body); }
+.chart .small { font-size: 12px; fill: var(--muted); }
+.chart .strong { font-weight: 600; fill: var(--ink); }
+.chart .box { fill: none; stroke: rgb(var(--c-faint)); stroke-width: 1.25; }
+.chart .accent { fill: rgb(var(--c-brand) / 0.14); stroke: var(--brand); stroke-width: 2; }
+.chart .frame { stroke: var(--brand); }
+.chart .wire { fill: none; stroke: rgb(var(--c-faint)); stroke-width: 1.25; }
+.chart .head { fill: rgb(var(--c-faint)); }
+.chart .grid { stroke: var(--line); }
+.chart .line { fill: none; stroke: rgb(var(--c-faint)); stroke-width: 2; }
+.chart .main { stroke: var(--brand); stroke-width: 2.5; }
+.chart .dot { fill: var(--brand); }
+.chart .dash { stroke-dasharray: 6 4; }
+.chart .dots { stroke-dasharray: 2 3; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
